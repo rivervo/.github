@@ -1,0 +1,43 @@
+name: Bug report
+description: Something doesn't work as documented, or differs from the PHP package
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: laravel-rust
+    attributes:
+      label: laravel-rust version
+      placeholder: "0.1.4"
+    validations:
+      required: true
+  - type: input
+    id: rust
+    attributes:
+      label: Rust version (rustc --version)
+    validations:
+      required: true
+  - type: dropdown
+    id: database
+    attributes:
+      label: Database
+      options: [SQLite, PostgreSQL, MySQL / MariaDB, Not relevant]
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: If the PHP package behaves differently, describe how.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or code to reproduce
+      render: rust
+    validations:
+      required: true

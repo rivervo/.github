@@ -22,6 +22,17 @@ Deploy from GitHub with every push, without downtime. Managed PostgreSQL, MySQL 
 | [Flask](https://github.com/rivervo/rivervo-template-flask) | Python web app |
 | [Static site](https://github.com/rivervo/rivervo-template-static) | HTML, CSS and JavaScript |
 
+### Laravel Rust packages
+
+Rust ports of the Laravel packages you already know, for [Laravel Rust](https://github.com/laravel/rust-framework) — same tables, config and behaviour as PHP:
+
+| Package | Port of | |
+|---|---|---|
+| [laravel-cashier](https://github.com/rivervo/laravel-cashier) | Laravel Cashier (Stripe) | [crates.io](https://crates.io/crates/laravel-cashier) |
+| [laravel-cashier-paddle](https://github.com/rivervo/laravel-cashier-paddle) | Laravel Cashier Paddle | [crates.io](https://crates.io/crates/laravel-cashier-paddle) |
+
+More are on the way. News: [@laravel_rust](https://t.me/laravel_rust) · Chat: [@laravelrust_chat](https://t.me/laravelrust_chat)
+
 ### Developer tools
 
 - **[Rivervo CLI](https://github.com/rivervo/rivervo-cli)** — deploys, logs, variables and services from the terminal: `npm install -g rivervo`
